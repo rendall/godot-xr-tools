@@ -1,0 +1,23 @@
+config_version=5
+
+[application]
+
+config/name="Grid Room Grip Test"
+run/main_scene="res://room.tscn"
+config/features=PackedStringArray("4.7", "Mobile")
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+
+[xr]
+
+openxr/enabled=true
+openxr/default_action_map="res://openxr_action_map.tres"
+openxr/foveation_level=3
+openxr/foveation_dynamic=true
+openxr/foveation_with_subsampled_images=true
+openxr/foveation_eye_tracked=true
+openxr/extensions/eye_gaze_interaction=false
+shaders/enabled=true
